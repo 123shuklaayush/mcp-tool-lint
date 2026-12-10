@@ -1,0 +1,32 @@
+{
+    "tools": [
+        {
+            "name": "get order",
+            "description": "Gets order",
+            "inputSchema": {
+                "type": "object",
+                "properties": { "id": {} },
+                "required": ["id", "region"]
+            }
+        },
+        {
+            "name": "search_orders",
+            "description": "Search the orders database and return the matching order records.",
+            "inputSchema": {
+                "type": "object",
+                "properties": { "query": { "type": "string" } }
+            }
+        },
+        {
+            "name": "find_orders",
+            "description": "Search the orders database and return matching order records.",
+            "inputSchema": {
+                "type": "object",
+                "properties": { "q": { "type": "string", "description": "Text to match." } },
+                "additionalProperties": false
+            },
+            "annotations": { "readOnlyHint": true }
+        },
+        { "name": "delete_order" }
+    ]
+}
